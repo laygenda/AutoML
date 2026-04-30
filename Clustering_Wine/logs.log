@@ -1,0 +1,900 @@
+2026-04-13 20:46:02,983:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 20:46:02,983:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 20:46:02,983:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 20:46:02,983:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 20:50:29,388:INFO:PyCaret ClusteringExperiment
+2026-04-13 20:50:29,388:INFO:Logging name: cluster-default-name
+2026-04-13 20:50:29,388:INFO:ML Usecase: MLUsecase.CLUSTERING
+2026-04-13 20:50:29,388:INFO:version 3.3.2
+2026-04-13 20:50:29,388:INFO:Initializing setup()
+2026-04-13 20:50:29,388:INFO:self.USI: 8f96
+2026-04-13 20:50:29,388:INFO:self._variable_keys: {'_ml_usecase', 'pipeline', 'X', 'log_plots_param', 'seed', 'USI', 'exp_id', 'exp_name_log', 'gpu_n_jobs_param', 'logging_param', 'html_param', 'n_jobs_param', 'memory', 'gpu_param', '_available_plots', 'idx', 'data'}
+2026-04-13 20:50:29,388:INFO:Checking environment
+2026-04-13 20:50:29,388:INFO:python_version: 3.10.11
+2026-04-13 20:50:29,388:INFO:python_build: ('tags/v3.10.11:7d4cc5a', 'Apr  5 2023 00:38:17')
+2026-04-13 20:50:29,388:INFO:machine: AMD64
+2026-04-13 20:50:29,388:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-13 20:50:29,388:INFO:Memory: svmem(total=8223330304, available=560238592, percent=93.2, used=7663091712, free=560238592)
+2026-04-13 20:50:29,388:INFO:Physical Core: 8
+2026-04-13 20:50:29,388:INFO:Logical Core: 12
+2026-04-13 20:50:29,388:INFO:Checking libraries
+2026-04-13 20:50:29,389:INFO:System:
+2026-04-13 20:50:29,389:INFO:    python: 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+2026-04-13 20:50:29,389:INFO:executable: c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\python.exe
+2026-04-13 20:50:29,389:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-13 20:50:29,389:INFO:PyCaret required dependencies:
+2026-04-13 20:50:29,390:WARNING:c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-04-13 20:50:30,191:INFO:                 pip: 25.3
+2026-04-13 20:50:30,191:INFO:          setuptools: 65.5.0
+2026-04-13 20:50:30,191:INFO:             pycaret: 3.3.2
+2026-04-13 20:50:30,191:INFO:             IPython: 8.37.0
+2026-04-13 20:50:30,191:INFO:          ipywidgets: 8.1.8
+2026-04-13 20:50:30,191:INFO:                tqdm: 4.67.1
+2026-04-13 20:50:30,191:INFO:               numpy: 1.26.4
+2026-04-13 20:50:30,191:INFO:              pandas: 2.1.4
+2026-04-13 20:50:30,191:INFO:              jinja2: 3.1.6
+2026-04-13 20:50:30,191:INFO:               scipy: 1.11.4
+2026-04-13 20:50:30,191:INFO:              joblib: 1.3.2
+2026-04-13 20:50:30,191:INFO:             sklearn: 1.4.2
+2026-04-13 20:50:30,191:INFO:                pyod: 2.1.0
+2026-04-13 20:50:30,191:INFO:            imblearn: 0.14.1
+2026-04-13 20:50:30,191:INFO:   category_encoders: 2.7.0
+2026-04-13 20:50:30,191:INFO:            lightgbm: 4.6.0
+2026-04-13 20:50:30,191:INFO:               numba: 0.62.1
+2026-04-13 20:50:30,191:INFO:            requests: 2.32.5
+2026-04-13 20:50:30,191:INFO:          matplotlib: 3.7.5
+2026-04-13 20:50:30,191:INFO:          scikitplot: 0.3.7
+2026-04-13 20:50:30,191:INFO:         yellowbrick: 1.5
+2026-04-13 20:50:30,191:INFO:              plotly: 6.5.0
+2026-04-13 20:50:30,191:INFO:    plotly-resampler: Not installed
+2026-04-13 20:50:30,191:INFO:             kaleido: 1.2.0
+2026-04-13 20:50:30,191:INFO:           schemdraw: 0.15
+2026-04-13 20:50:30,191:INFO:         statsmodels: 0.14.6
+2026-04-13 20:50:30,191:INFO:              sktime: 0.26.0
+2026-04-13 20:50:30,191:INFO:               tbats: 1.1.3
+2026-04-13 20:50:30,192:INFO:            pmdarima: 2.0.4
+2026-04-13 20:50:30,192:INFO:              psutil: 7.1.3
+2026-04-13 20:50:30,192:INFO:          markupsafe: 3.0.3
+2026-04-13 20:50:30,192:INFO:             pickle5: Not installed
+2026-04-13 20:50:30,192:INFO:         cloudpickle: 3.1.2
+2026-04-13 20:50:30,192:INFO:         deprecation: 2.1.0
+2026-04-13 20:50:30,192:INFO:              xxhash: 3.6.0
+2026-04-13 20:50:30,192:INFO:           wurlitzer: Not installed
+2026-04-13 20:50:30,192:INFO:PyCaret optional dependencies:
+2026-04-13 20:50:53,813:INFO:                shap: 0.44.1
+2026-04-13 20:50:53,813:INFO:           interpret: 0.6.9
+2026-04-13 20:50:53,813:INFO:                umap: 0.5.7
+2026-04-13 20:50:53,813:INFO:     ydata_profiling: 4.18.1
+2026-04-13 20:50:53,813:INFO:  explainerdashboard: 0.5.8
+2026-04-13 20:50:53,813:INFO:             autoviz: Not installed
+2026-04-13 20:50:53,813:INFO:           fairlearn: 0.7.0
+2026-04-13 20:50:53,813:INFO:          deepchecks: Not installed
+2026-04-13 20:50:53,813:INFO:             xgboost: 3.1.2
+2026-04-13 20:50:53,813:INFO:            catboost: 1.2.8
+2026-04-13 20:50:53,813:INFO:              kmodes: 0.12.2
+2026-04-13 20:50:53,813:INFO:             mlxtend: 0.23.4
+2026-04-13 20:50:53,813:INFO:       statsforecast: 1.5.0
+2026-04-13 20:50:53,813:INFO:        tune_sklearn: Not installed
+2026-04-13 20:50:53,813:INFO:                 ray: Not installed
+2026-04-13 20:50:53,813:INFO:            hyperopt: 0.2.7
+2026-04-13 20:50:53,813:INFO:              optuna: 4.6.0
+2026-04-13 20:50:53,813:INFO:               skopt: 0.10.2
+2026-04-13 20:50:53,813:INFO:              mlflow: 3.11.1
+2026-04-13 20:50:53,814:INFO:              gradio: 6.11.0
+2026-04-13 20:50:53,814:INFO:             fastapi: 0.135.3
+2026-04-13 20:50:53,814:INFO:             uvicorn: 0.44.0
+2026-04-13 20:50:53,814:INFO:              m2cgen: 0.10.0
+2026-04-13 20:50:53,814:INFO:           evidently: 0.4.40
+2026-04-13 20:50:53,814:INFO:               fugue: 0.8.7
+2026-04-13 20:50:53,814:INFO:           streamlit: Not installed
+2026-04-13 20:50:53,814:INFO:             prophet: Not installed
+2026-04-13 20:50:53,814:INFO:None
+2026-04-13 20:50:53,814:INFO:Set up data.
+2026-04-13 20:50:53,828:INFO:Set up index.
+2026-04-13 20:50:53,828:INFO:Assigning column types.
+2026-04-13 20:50:53,835:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-13 20:50:53,835:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2026-04-13 20:50:53,835:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 20:50:53,843:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2026-04-13 20:50:53,843:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 20:50:53,843:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-13 20:50:53,843:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 20:50:53,843:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 20:50:53,845:INFO:Preparing preprocessing pipeline...
+2026-04-13 20:50:53,845:INFO:Set up simple imputation.
+2026-04-13 20:50:53,845:INFO:Set up feature normalization.
+2026-04-13 20:50:53,868:INFO:Finished creating preprocessing pipeline.
+2026-04-13 20:50:53,872:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\LAYGEN~1\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['fixed acidity',
+                                             'volatile acidity', 'citric acid',
+                                             'residual sugar', 'chlorides',
+                                             'free sulfur dioxide',
+                                             'total sulfur dioxide', 'density',
+                                             'pH', 'sulphates', 'alcohol'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))])
+2026-04-13 20:50:53,872:INFO:Creating final display dataframe.
+2026-04-13 20:50:53,887:INFO:Setup _display_container:                Description                 Value
+0               Session id                   123
+1      Original data shape            (6497, 11)
+2   Transformed data shape            (6497, 11)
+3         Numeric features                    11
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                Normalize                  True
+9         Normalize method                zscore
+10                CPU Jobs                    -1
+11                 Use GPU                 False
+12          Log Experiment                 False
+13         Experiment Name  cluster-default-name
+14                     USI                  8f96
+2026-04-13 20:50:53,894:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 20:50:53,894:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 20:50:53,894:INFO:setup() successfully completed in 24.55s...............
+2026-04-13 20:52:19,525:INFO:Initializing create_model()
+2026-04-13 20:52:19,525:INFO:create_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000016FBE3762C0>, estimator=kmeans, num_clusters=4, fraction=0.05, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-13 20:52:19,525:INFO:Checking exceptions
+2026-04-13 20:52:19,590:INFO:Importing untrained model
+2026-04-13 20:52:19,598:INFO:K-Means Clustering Imported successfully
+2026-04-13 20:52:19,607:INFO:Fitting Model
+2026-04-13 20:52:19,636:WARNING:c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] The system cannot find the file specified
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+
+2026-04-13 20:52:19,641:WARNING:  File "c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+2026-04-13 20:52:19,642:WARNING:    cpu_info = subprocess.run(
+2026-04-13 20:52:19,642:WARNING:  File "c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 503, in run
+2026-04-13 20:52:19,642:WARNING:    with Popen(*popenargs, **kwargs) as process:
+2026-04-13 20:52:19,642:WARNING:  File "c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 971, in __init__
+2026-04-13 20:52:19,642:WARNING:    self._execute_child(args, executable, preexec_fn, close_fds,
+2026-04-13 20:52:19,642:WARNING:  File "c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1456, in _execute_child
+2026-04-13 20:52:19,642:WARNING:    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+2026-04-13 20:52:20,584:INFO:KMeans(n_clusters=4, random_state=123)
+2026-04-13 20:52:20,585:INFO:create_models() successfully completed......................................
+2026-04-13 20:52:20,588:INFO:Uploading results into container
+2026-04-13 20:52:20,592:INFO:Uploading model into container now
+2026-04-13 20:52:20,599:INFO:_master_model_container: 1
+2026-04-13 20:52:20,599:INFO:_display_container: 2
+2026-04-13 20:52:20,599:INFO:KMeans(n_clusters=4, random_state=123)
+2026-04-13 20:52:20,600:INFO:create_model() successfully completed......................................
+2026-04-13 20:52:24,612:INFO:Initializing plot_model()
+2026-04-13 20:52:24,612:INFO:plot_model(plot=elbow, fold=None, verbose=True, display=None, display_format=None, estimator=KMeans(n_clusters=4, random_state=123), feature_name=None, fit_kwargs=None, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000016FBE3762C0>, system=True)
+2026-04-13 20:52:24,613:INFO:Checking exceptions
+2026-04-13 20:52:24,619:INFO:Preloading libraries
+2026-04-13 20:52:24,620:INFO:Copying training dataset
+2026-04-13 20:52:24,620:INFO:Plot type: elbow
+2026-04-13 20:52:24,683:INFO:Fitting Model
+2026-04-13 20:52:25,156:INFO:Visual Rendered Successfully
+2026-04-13 20:52:25,628:INFO:plot_model() successfully completed......................................
+2026-04-13 22:13:04,010:INFO:PyCaret ClusteringExperiment
+2026-04-13 22:13:04,011:INFO:Logging name: cluster-default-name
+2026-04-13 22:13:04,011:INFO:ML Usecase: MLUsecase.CLUSTERING
+2026-04-13 22:13:04,011:INFO:version 3.3.2
+2026-04-13 22:13:04,011:INFO:Initializing setup()
+2026-04-13 22:13:04,011:INFO:self.USI: 70c0
+2026-04-13 22:13:04,011:INFO:self._variable_keys: {'_ml_usecase', 'pipeline', 'X', 'log_plots_param', 'seed', 'USI', 'exp_id', 'exp_name_log', 'gpu_n_jobs_param', 'logging_param', 'html_param', 'n_jobs_param', 'memory', 'gpu_param', '_available_plots', 'idx', 'data'}
+2026-04-13 22:13:04,011:INFO:Checking environment
+2026-04-13 22:13:04,011:INFO:python_version: 3.10.11
+2026-04-13 22:13:04,011:INFO:python_build: ('tags/v3.10.11:7d4cc5a', 'Apr  5 2023 00:38:17')
+2026-04-13 22:13:04,011:INFO:machine: AMD64
+2026-04-13 22:13:04,011:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-13 22:13:04,013:INFO:Memory: svmem(total=8223330304, available=727961600, percent=91.1, used=7495368704, free=727961600)
+2026-04-13 22:13:04,013:INFO:Physical Core: 8
+2026-04-13 22:13:04,013:INFO:Logical Core: 12
+2026-04-13 22:13:04,013:INFO:Checking libraries
+2026-04-13 22:13:04,013:INFO:System:
+2026-04-13 22:13:04,013:INFO:    python: 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+2026-04-13 22:13:04,013:INFO:executable: c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\python.exe
+2026-04-13 22:13:04,013:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-13 22:13:04,013:INFO:PyCaret required dependencies:
+2026-04-13 22:13:04,013:INFO:                 pip: 25.3
+2026-04-13 22:13:04,013:INFO:          setuptools: 65.5.0
+2026-04-13 22:13:04,013:INFO:             pycaret: 3.3.2
+2026-04-13 22:13:04,013:INFO:             IPython: 8.37.0
+2026-04-13 22:13:04,013:INFO:          ipywidgets: 8.1.8
+2026-04-13 22:13:04,013:INFO:                tqdm: 4.67.1
+2026-04-13 22:13:04,013:INFO:               numpy: 1.26.4
+2026-04-13 22:13:04,013:INFO:              pandas: 2.1.4
+2026-04-13 22:13:04,013:INFO:              jinja2: 3.1.6
+2026-04-13 22:13:04,013:INFO:               scipy: 1.11.4
+2026-04-13 22:13:04,013:INFO:              joblib: 1.3.2
+2026-04-13 22:13:04,013:INFO:             sklearn: 1.4.2
+2026-04-13 22:13:04,013:INFO:                pyod: 2.1.0
+2026-04-13 22:13:04,013:INFO:            imblearn: 0.14.1
+2026-04-13 22:13:04,013:INFO:   category_encoders: 2.7.0
+2026-04-13 22:13:04,013:INFO:            lightgbm: 4.6.0
+2026-04-13 22:13:04,013:INFO:               numba: 0.62.1
+2026-04-13 22:13:04,013:INFO:            requests: 2.32.5
+2026-04-13 22:13:04,013:INFO:          matplotlib: 3.7.5
+2026-04-13 22:13:04,013:INFO:          scikitplot: 0.3.7
+2026-04-13 22:13:04,013:INFO:         yellowbrick: 1.5
+2026-04-13 22:13:04,013:INFO:              plotly: 6.5.0
+2026-04-13 22:13:04,013:INFO:    plotly-resampler: Not installed
+2026-04-13 22:13:04,013:INFO:             kaleido: 1.2.0
+2026-04-13 22:13:04,013:INFO:           schemdraw: 0.15
+2026-04-13 22:13:04,013:INFO:         statsmodels: 0.14.6
+2026-04-13 22:13:04,013:INFO:              sktime: 0.26.0
+2026-04-13 22:13:04,013:INFO:               tbats: 1.1.3
+2026-04-13 22:13:04,013:INFO:            pmdarima: 2.0.4
+2026-04-13 22:13:04,013:INFO:              psutil: 7.1.3
+2026-04-13 22:13:04,013:INFO:          markupsafe: 3.0.3
+2026-04-13 22:13:04,013:INFO:             pickle5: Not installed
+2026-04-13 22:13:04,013:INFO:         cloudpickle: 3.1.2
+2026-04-13 22:13:04,013:INFO:         deprecation: 2.1.0
+2026-04-13 22:13:04,013:INFO:              xxhash: 3.6.0
+2026-04-13 22:13:04,013:INFO:           wurlitzer: Not installed
+2026-04-13 22:13:04,013:INFO:PyCaret optional dependencies:
+2026-04-13 22:13:04,013:INFO:                shap: 0.44.1
+2026-04-13 22:13:04,013:INFO:           interpret: 0.6.9
+2026-04-13 22:13:04,013:INFO:                umap: 0.5.7
+2026-04-13 22:13:04,013:INFO:     ydata_profiling: 4.18.1
+2026-04-13 22:13:04,013:INFO:  explainerdashboard: 0.5.8
+2026-04-13 22:13:04,013:INFO:             autoviz: Not installed
+2026-04-13 22:13:04,013:INFO:           fairlearn: 0.7.0
+2026-04-13 22:13:04,013:INFO:          deepchecks: Not installed
+2026-04-13 22:13:04,013:INFO:             xgboost: 3.1.2
+2026-04-13 22:13:04,013:INFO:            catboost: 1.2.8
+2026-04-13 22:13:04,013:INFO:              kmodes: 0.12.2
+2026-04-13 22:13:04,013:INFO:             mlxtend: 0.23.4
+2026-04-13 22:13:04,013:INFO:       statsforecast: 1.5.0
+2026-04-13 22:13:04,013:INFO:        tune_sklearn: Not installed
+2026-04-13 22:13:04,013:INFO:                 ray: Not installed
+2026-04-13 22:13:04,013:INFO:            hyperopt: 0.2.7
+2026-04-13 22:13:04,013:INFO:              optuna: 4.6.0
+2026-04-13 22:13:04,013:INFO:               skopt: 0.10.2
+2026-04-13 22:13:04,013:INFO:              mlflow: 3.11.1
+2026-04-13 22:13:04,013:INFO:              gradio: 6.11.0
+2026-04-13 22:13:04,013:INFO:             fastapi: 0.135.3
+2026-04-13 22:13:04,013:INFO:             uvicorn: 0.44.0
+2026-04-13 22:13:04,013:INFO:              m2cgen: 0.10.0
+2026-04-13 22:13:04,013:INFO:           evidently: 0.4.40
+2026-04-13 22:13:04,013:INFO:               fugue: 0.8.7
+2026-04-13 22:13:04,013:INFO:           streamlit: Not installed
+2026-04-13 22:13:04,013:INFO:             prophet: Not installed
+2026-04-13 22:13:04,013:INFO:None
+2026-04-13 22:13:04,013:INFO:Set up data.
+2026-04-13 22:13:04,013:INFO:Set up index.
+2026-04-13 22:13:04,013:INFO:Assigning column types.
+2026-04-13 22:13:04,020:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-13 22:13:04,020:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2026-04-13 22:13:04,020:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:13:04,020:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2026-04-13 22:13:04,020:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:13:04,020:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-13 22:13:04,020:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:13:04,020:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:13:04,025:INFO:Preparing preprocessing pipeline...
+2026-04-13 22:13:04,025:INFO:Set up simple imputation.
+2026-04-13 22:13:04,025:INFO:Set up feature normalization.
+2026-04-13 22:13:04,046:INFO:Finished creating preprocessing pipeline.
+2026-04-13 22:13:04,050:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\LAYGEN~1\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['fixed acidity',
+                                             'volatile acidity', 'citric acid',
+                                             'residual sugar', 'chlorides',
+                                             'free sulfur dioxide',
+                                             'total sulfur dioxide', 'density',
+                                             'pH', 'sulphates', 'alcohol'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))])
+2026-04-13 22:13:04,050:INFO:Creating final display dataframe.
+2026-04-13 22:13:04,070:INFO:Setup _display_container:                Description                 Value
+0               Session id                   123
+1      Original data shape            (6497, 11)
+2   Transformed data shape            (6497, 11)
+3         Numeric features                    11
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                Normalize                  True
+9         Normalize method                zscore
+10                CPU Jobs                    -1
+11                 Use GPU                 False
+12          Log Experiment                 False
+13         Experiment Name  cluster-default-name
+14                     USI                  70c0
+2026-04-13 22:13:04,080:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:13:04,080:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:13:04,080:INFO:setup() successfully completed in 0.16s...............
+2026-04-13 22:13:04,103:INFO:Initializing create_model()
+2026-04-13 22:13:04,103:INFO:create_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000016FC4B663B0>, estimator=kmeans, num_clusters=4, fraction=0.05, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-13 22:13:04,103:INFO:Checking exceptions
+2026-04-13 22:13:04,172:INFO:Importing untrained model
+2026-04-13 22:13:04,176:INFO:K-Means Clustering Imported successfully
+2026-04-13 22:13:04,183:INFO:Fitting Model
+2026-04-13 22:13:05,172:INFO:KMeans(n_clusters=4, random_state=123)
+2026-04-13 22:13:05,172:INFO:create_models() successfully completed......................................
+2026-04-13 22:13:05,175:INFO:Uploading results into container
+2026-04-13 22:13:05,178:INFO:Uploading model into container now
+2026-04-13 22:13:05,205:INFO:_master_model_container: 1
+2026-04-13 22:13:05,206:INFO:_display_container: 2
+2026-04-13 22:13:05,209:INFO:KMeans(n_clusters=4, random_state=123)
+2026-04-13 22:13:05,209:INFO:create_model() successfully completed......................................
+2026-04-13 22:13:06,136:INFO:Initializing plot_model()
+2026-04-13 22:13:06,136:INFO:plot_model(plot=elbow, fold=None, verbose=True, display=None, display_format=None, estimator=KMeans(n_clusters=4, random_state=123), feature_name=None, fit_kwargs=None, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000016FC4B663B0>, system=True)
+2026-04-13 22:13:06,136:INFO:Checking exceptions
+2026-04-13 22:13:06,140:INFO:Preloading libraries
+2026-04-13 22:13:06,140:INFO:Copying training dataset
+2026-04-13 22:13:06,142:INFO:Plot type: elbow
+2026-04-13 22:13:06,173:INFO:Fitting Model
+2026-04-13 22:13:06,604:INFO:Visual Rendered Successfully
+2026-04-13 22:13:06,911:INFO:plot_model() successfully completed......................................
+2026-04-13 22:19:50,619:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 22:19:50,619:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 22:19:50,619:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 22:19:50,619:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 22:22:49,559:INFO:PyCaret ClusteringExperiment
+2026-04-13 22:22:49,561:INFO:Logging name: cluster-default-name
+2026-04-13 22:22:49,561:INFO:ML Usecase: MLUsecase.CLUSTERING
+2026-04-13 22:22:49,561:INFO:version 3.3.2
+2026-04-13 22:22:49,561:INFO:Initializing setup()
+2026-04-13 22:22:49,561:INFO:self.USI: b0d0
+2026-04-13 22:22:49,561:INFO:self._variable_keys: {'USI', 'log_plots_param', '_ml_usecase', 'gpu_n_jobs_param', 'memory', 'idx', 'gpu_param', 'data', 'logging_param', 'exp_name_log', 'seed', 'n_jobs_param', 'pipeline', '_available_plots', 'html_param', 'exp_id', 'X'}
+2026-04-13 22:22:49,562:INFO:Checking environment
+2026-04-13 22:22:49,562:INFO:python_version: 3.10.11
+2026-04-13 22:22:49,562:INFO:python_build: ('tags/v3.10.11:7d4cc5a', 'Apr  5 2023 00:38:17')
+2026-04-13 22:22:49,562:INFO:machine: AMD64
+2026-04-13 22:22:49,562:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-13 22:22:49,563:INFO:Memory: svmem(total=8223330304, available=1217347584, percent=85.2, used=7005982720, free=1217347584)
+2026-04-13 22:22:49,563:INFO:Physical Core: 8
+2026-04-13 22:22:49,563:INFO:Logical Core: 12
+2026-04-13 22:22:49,563:INFO:Checking libraries
+2026-04-13 22:22:49,563:INFO:System:
+2026-04-13 22:22:49,564:INFO:    python: 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+2026-04-13 22:22:49,564:INFO:executable: c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\python.exe
+2026-04-13 22:22:49,564:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-13 22:22:49,564:INFO:PyCaret required dependencies:
+2026-04-13 22:22:49,568:WARNING:c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-04-13 22:22:50,938:INFO:                 pip: 25.3
+2026-04-13 22:22:50,938:INFO:          setuptools: 65.5.0
+2026-04-13 22:22:50,938:INFO:             pycaret: 3.3.2
+2026-04-13 22:22:50,938:INFO:             IPython: 8.37.0
+2026-04-13 22:22:50,938:INFO:          ipywidgets: 8.1.8
+2026-04-13 22:22:50,938:INFO:                tqdm: 4.67.1
+2026-04-13 22:22:50,938:INFO:               numpy: 1.26.4
+2026-04-13 22:22:50,938:INFO:              pandas: 2.1.4
+2026-04-13 22:22:50,938:INFO:              jinja2: 3.1.6
+2026-04-13 22:22:50,938:INFO:               scipy: 1.11.4
+2026-04-13 22:22:50,938:INFO:              joblib: 1.3.2
+2026-04-13 22:22:50,938:INFO:             sklearn: 1.4.2
+2026-04-13 22:22:50,938:INFO:                pyod: 2.1.0
+2026-04-13 22:22:50,938:INFO:            imblearn: 0.14.1
+2026-04-13 22:22:50,938:INFO:   category_encoders: 2.7.0
+2026-04-13 22:22:50,938:INFO:            lightgbm: 4.6.0
+2026-04-13 22:22:50,939:INFO:               numba: 0.62.1
+2026-04-13 22:22:50,939:INFO:            requests: 2.32.5
+2026-04-13 22:22:50,939:INFO:          matplotlib: 3.7.5
+2026-04-13 22:22:50,939:INFO:          scikitplot: 0.3.7
+2026-04-13 22:22:50,939:INFO:         yellowbrick: 1.5
+2026-04-13 22:22:50,939:INFO:              plotly: 6.5.0
+2026-04-13 22:22:50,939:INFO:    plotly-resampler: Not installed
+2026-04-13 22:22:50,939:INFO:             kaleido: 1.2.0
+2026-04-13 22:22:50,939:INFO:           schemdraw: 0.15
+2026-04-13 22:22:50,939:INFO:         statsmodels: 0.14.6
+2026-04-13 22:22:50,939:INFO:              sktime: 0.26.0
+2026-04-13 22:22:50,939:INFO:               tbats: 1.1.3
+2026-04-13 22:22:50,939:INFO:            pmdarima: 2.0.4
+2026-04-13 22:22:50,939:INFO:              psutil: 7.1.3
+2026-04-13 22:22:50,939:INFO:          markupsafe: 3.0.3
+2026-04-13 22:22:50,939:INFO:             pickle5: Not installed
+2026-04-13 22:22:50,939:INFO:         cloudpickle: 3.1.2
+2026-04-13 22:22:50,939:INFO:         deprecation: 2.1.0
+2026-04-13 22:22:50,939:INFO:              xxhash: 3.6.0
+2026-04-13 22:22:50,940:INFO:           wurlitzer: Not installed
+2026-04-13 22:22:50,940:INFO:PyCaret optional dependencies:
+2026-04-13 22:23:11,808:INFO:                shap: 0.44.1
+2026-04-13 22:23:11,808:INFO:           interpret: 0.6.9
+2026-04-13 22:23:11,808:INFO:                umap: 0.5.7
+2026-04-13 22:23:11,808:INFO:     ydata_profiling: 4.18.1
+2026-04-13 22:23:11,808:INFO:  explainerdashboard: 0.5.8
+2026-04-13 22:23:11,808:INFO:             autoviz: Not installed
+2026-04-13 22:23:11,808:INFO:           fairlearn: 0.7.0
+2026-04-13 22:23:11,809:INFO:          deepchecks: Not installed
+2026-04-13 22:23:11,809:INFO:             xgboost: 3.1.2
+2026-04-13 22:23:11,809:INFO:            catboost: 1.2.8
+2026-04-13 22:23:11,809:INFO:              kmodes: 0.12.2
+2026-04-13 22:23:11,809:INFO:             mlxtend: 0.23.4
+2026-04-13 22:23:11,809:INFO:       statsforecast: 1.5.0
+2026-04-13 22:23:11,809:INFO:        tune_sklearn: Not installed
+2026-04-13 22:23:11,809:INFO:                 ray: Not installed
+2026-04-13 22:23:11,809:INFO:            hyperopt: 0.2.7
+2026-04-13 22:23:11,809:INFO:              optuna: 4.6.0
+2026-04-13 22:23:11,809:INFO:               skopt: 0.10.2
+2026-04-13 22:23:11,809:INFO:              mlflow: 3.11.1
+2026-04-13 22:23:11,809:INFO:              gradio: 6.11.0
+2026-04-13 22:23:11,809:INFO:             fastapi: 0.135.3
+2026-04-13 22:23:11,809:INFO:             uvicorn: 0.44.0
+2026-04-13 22:23:11,809:INFO:              m2cgen: 0.10.0
+2026-04-13 22:23:11,809:INFO:           evidently: 0.4.40
+2026-04-13 22:23:11,809:INFO:               fugue: 0.8.7
+2026-04-13 22:23:11,809:INFO:           streamlit: Not installed
+2026-04-13 22:23:11,809:INFO:             prophet: Not installed
+2026-04-13 22:23:11,809:INFO:None
+2026-04-13 22:23:11,809:INFO:Set up data.
+2026-04-13 22:23:11,836:INFO:Set up index.
+2026-04-13 22:23:11,838:INFO:Assigning column types.
+2026-04-13 22:23:11,849:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-13 22:23:11,849:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2026-04-13 22:23:11,849:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:23:11,853:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2026-04-13 22:23:11,853:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:23:11,853:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-13 22:23:11,853:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:23:11,853:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:23:11,857:INFO:Preparing preprocessing pipeline...
+2026-04-13 22:23:11,857:INFO:Set up simple imputation.
+2026-04-13 22:23:11,857:INFO:Set up feature normalization.
+2026-04-13 22:23:11,878:INFO:Finished creating preprocessing pipeline.
+2026-04-13 22:23:11,883:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\LAYGEN~1\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['fixed acidity',
+                                             'volatile acidity', 'citric acid',
+                                             'residual sugar', 'chlorides',
+                                             'free sulfur dioxide',
+                                             'total sulfur dioxide', 'density',
+                                             'pH', 'sulphates', 'alcohol'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))])
+2026-04-13 22:23:11,883:INFO:Creating final display dataframe.
+2026-04-13 22:23:11,900:INFO:Setup _display_container:                Description                 Value
+0               Session id                   123
+1      Original data shape            (6497, 11)
+2   Transformed data shape            (6497, 11)
+3         Numeric features                    11
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                Normalize                  True
+9         Normalize method                zscore
+10                CPU Jobs                    -1
+11                 Use GPU                 False
+12          Log Experiment                 False
+13         Experiment Name  cluster-default-name
+14                     USI                  b0d0
+2026-04-13 22:23:11,909:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:23:11,909:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:23:11,909:INFO:setup() successfully completed in 22.41s...............
+2026-04-13 22:23:55,954:INFO:Initializing create_model()
+2026-04-13 22:23:55,954:INFO:create_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E72CC91180>, estimator=kmeans, num_clusters=4, fraction=0.05, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-13 22:23:55,955:INFO:Checking exceptions
+2026-04-13 22:23:56,015:INFO:Importing untrained model
+2026-04-13 22:23:56,021:INFO:K-Means Clustering Imported successfully
+2026-04-13 22:23:56,030:INFO:Fitting Model
+2026-04-13 22:23:56,110:WARNING:c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] The system cannot find the file specified
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+
+2026-04-13 22:23:56,115:WARNING:  File "c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+2026-04-13 22:23:56,115:WARNING:    cpu_info = subprocess.run(
+2026-04-13 22:23:56,115:WARNING:  File "c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 503, in run
+2026-04-13 22:23:56,116:WARNING:    with Popen(*popenargs, **kwargs) as process:
+2026-04-13 22:23:56,116:WARNING:  File "c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 971, in __init__
+2026-04-13 22:23:56,116:WARNING:    self._execute_child(args, executable, preexec_fn, close_fds,
+2026-04-13 22:23:56,116:WARNING:  File "c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1456, in _execute_child
+2026-04-13 22:23:56,116:WARNING:    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+2026-04-13 22:23:57,085:INFO:KMeans(n_clusters=4, random_state=123)
+2026-04-13 22:23:57,085:INFO:create_models() successfully completed......................................
+2026-04-13 22:23:57,094:INFO:Uploading results into container
+2026-04-13 22:23:57,104:INFO:Uploading model into container now
+2026-04-13 22:23:57,116:INFO:_master_model_container: 1
+2026-04-13 22:23:57,116:INFO:_display_container: 2
+2026-04-13 22:23:57,118:INFO:KMeans(n_clusters=4, random_state=123)
+2026-04-13 22:23:57,119:INFO:create_model() successfully completed......................................
+2026-04-13 22:24:18,120:INFO:Initializing plot_model()
+2026-04-13 22:24:18,120:INFO:plot_model(plot=elbow, fold=None, verbose=True, display=None, display_format=None, estimator=KMeans(n_clusters=4, random_state=123), feature_name=None, fit_kwargs=None, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E72CC91180>, system=True)
+2026-04-13 22:24:18,120:INFO:Checking exceptions
+2026-04-13 22:24:18,125:INFO:Preloading libraries
+2026-04-13 22:24:18,126:INFO:Copying training dataset
+2026-04-13 22:24:18,126:INFO:Plot type: elbow
+2026-04-13 22:24:18,179:INFO:Fitting Model
+2026-04-13 22:24:18,653:INFO:Visual Rendered Successfully
+2026-04-13 22:24:18,981:INFO:plot_model() successfully completed......................................
+2026-04-13 22:25:02,727:INFO:Initializing create_model()
+2026-04-13 22:25:02,728:INFO:create_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E72CC91180>, estimator=kmeans, num_clusters=6, fraction=0.05, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-13 22:25:02,728:INFO:Checking exceptions
+2026-04-13 22:25:02,795:INFO:Importing untrained model
+2026-04-13 22:25:02,804:INFO:K-Means Clustering Imported successfully
+2026-04-13 22:25:02,809:INFO:Fitting Model
+2026-04-13 22:25:03,783:INFO:KMeans(n_clusters=6, random_state=123)
+2026-04-13 22:25:03,783:INFO:create_models() successfully completed......................................
+2026-04-13 22:25:03,787:INFO:Uploading results into container
+2026-04-13 22:25:03,790:INFO:Uploading model into container now
+2026-04-13 22:25:03,804:INFO:_master_model_container: 2
+2026-04-13 22:25:03,804:INFO:_display_container: 3
+2026-04-13 22:25:03,805:INFO:KMeans(n_clusters=6, random_state=123)
+2026-04-13 22:25:03,805:INFO:create_model() successfully completed......................................
+2026-04-13 22:25:41,127:INFO:Initializing evaluate_model()
+2026-04-13 22:25:41,127:INFO:evaluate_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E72CC91180>, estimator=KMeans(n_clusters=6, random_state=123), fold=None, fit_kwargs=None, plot_kwargs=None, feature_name=None, groups=None)
+2026-04-13 22:25:41,144:INFO:Initializing plot_model()
+2026-04-13 22:25:41,144:INFO:plot_model(plot=pipeline, fold=None, verbose=False, display=None, display_format=None, estimator=KMeans(n_clusters=6, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E72CC91180>, system=True)
+2026-04-13 22:25:41,144:INFO:Checking exceptions
+2026-04-13 22:25:41,147:INFO:Preloading libraries
+2026-04-13 22:25:41,147:INFO:Copying training dataset
+2026-04-13 22:25:41,147:INFO:Plot type: pipeline
+2026-04-13 22:25:41,330:INFO:Visual Rendered Successfully
+2026-04-13 22:25:41,605:INFO:plot_model() successfully completed......................................
+2026-04-13 22:26:07,178:INFO:Initializing plot_model()
+2026-04-13 22:26:07,178:INFO:plot_model(plot=tsne, fold=None, verbose=False, display=None, display_format=None, estimator=KMeans(n_clusters=6, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E72CC91180>, system=True)
+2026-04-13 22:26:07,178:INFO:Checking exceptions
+2026-04-13 22:26:07,181:INFO:Preloading libraries
+2026-04-13 22:26:07,181:INFO:Copying training dataset
+2026-04-13 22:26:07,181:INFO:Plot type: tsne
+2026-04-13 22:26:07,182:INFO:SubProcess assign_model() called ==================================
+2026-04-13 22:26:07,182:INFO:Initializing assign_model()
+2026-04-13 22:26:07,182:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E72CC91180>, model=KMeans(n_clusters=6, random_state=123), transformation=True, score=False, verbose=False)
+2026-04-13 22:26:07,182:INFO:Checking exceptions
+2026-04-13 22:26:07,182:INFO:Determining Trained Model
+2026-04-13 22:26:07,182:INFO:Trained Model : K-Means Clustering
+2026-04-13 22:26:07,182:INFO:Copying data
+2026-04-13 22:26:07,203:INFO:Transformation parameter set to True. Assigned clusters are attached on transformed dataset.
+2026-04-13 22:26:07,206:INFO:(6497, 12)
+2026-04-13 22:26:07,206:INFO:assign_model() successfully completed......................................
+2026-04-13 22:26:07,207:INFO:SubProcess assign_model() end ==================================
+2026-04-13 22:26:07,208:INFO:Fitting TSNE()
+2026-04-13 22:27:00,674:INFO:Sorting dataframe
+2026-04-13 22:27:00,681:INFO:Rendering Visual
+2026-04-13 22:27:03,382:INFO:Visual Rendered Successfully
+2026-04-13 22:27:03,751:INFO:plot_model() successfully completed......................................
+2026-04-13 22:27:03,967:INFO:Initializing plot_model()
+2026-04-13 22:27:03,968:INFO:plot_model(plot=pipeline, fold=None, verbose=False, display=None, display_format=None, estimator=KMeans(n_clusters=6, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E72CC91180>, system=True)
+2026-04-13 22:27:03,968:INFO:Checking exceptions
+2026-04-13 22:27:03,970:INFO:Preloading libraries
+2026-04-13 22:27:03,972:INFO:Copying training dataset
+2026-04-13 22:27:03,973:INFO:Plot type: pipeline
+2026-04-13 22:27:04,091:INFO:Visual Rendered Successfully
+2026-04-13 22:27:04,460:INFO:plot_model() successfully completed......................................
+2026-04-13 22:27:27,770:INFO:PyCaret ClusteringExperiment
+2026-04-13 22:27:27,771:INFO:Logging name: cluster-default-name
+2026-04-13 22:27:27,771:INFO:ML Usecase: MLUsecase.CLUSTERING
+2026-04-13 22:27:27,771:INFO:version 3.3.2
+2026-04-13 22:27:27,771:INFO:Initializing setup()
+2026-04-13 22:27:27,771:INFO:self.USI: 63e3
+2026-04-13 22:27:27,771:INFO:self._variable_keys: {'USI', 'log_plots_param', '_ml_usecase', 'gpu_n_jobs_param', 'memory', 'idx', 'gpu_param', 'data', 'logging_param', 'exp_name_log', 'seed', 'n_jobs_param', 'pipeline', '_available_plots', 'html_param', 'exp_id', 'X'}
+2026-04-13 22:27:27,771:INFO:Checking environment
+2026-04-13 22:27:27,771:INFO:python_version: 3.10.11
+2026-04-13 22:27:27,771:INFO:python_build: ('tags/v3.10.11:7d4cc5a', 'Apr  5 2023 00:38:17')
+2026-04-13 22:27:27,771:INFO:machine: AMD64
+2026-04-13 22:27:27,771:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-13 22:27:27,772:INFO:Memory: svmem(total=8223330304, available=781213696, percent=90.5, used=7442116608, free=781213696)
+2026-04-13 22:27:27,772:INFO:Physical Core: 8
+2026-04-13 22:27:27,772:INFO:Logical Core: 12
+2026-04-13 22:27:27,773:INFO:Checking libraries
+2026-04-13 22:27:27,773:INFO:System:
+2026-04-13 22:27:27,773:INFO:    python: 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+2026-04-13 22:27:27,773:INFO:executable: c:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\python.exe
+2026-04-13 22:27:27,773:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-13 22:27:27,773:INFO:PyCaret required dependencies:
+2026-04-13 22:27:27,773:INFO:                 pip: 25.3
+2026-04-13 22:27:27,773:INFO:          setuptools: 65.5.0
+2026-04-13 22:27:27,773:INFO:             pycaret: 3.3.2
+2026-04-13 22:27:27,773:INFO:             IPython: 8.37.0
+2026-04-13 22:27:27,773:INFO:          ipywidgets: 8.1.8
+2026-04-13 22:27:27,773:INFO:                tqdm: 4.67.1
+2026-04-13 22:27:27,773:INFO:               numpy: 1.26.4
+2026-04-13 22:27:27,773:INFO:              pandas: 2.1.4
+2026-04-13 22:27:27,773:INFO:              jinja2: 3.1.6
+2026-04-13 22:27:27,773:INFO:               scipy: 1.11.4
+2026-04-13 22:27:27,773:INFO:              joblib: 1.3.2
+2026-04-13 22:27:27,773:INFO:             sklearn: 1.4.2
+2026-04-13 22:27:27,773:INFO:                pyod: 2.1.0
+2026-04-13 22:27:27,773:INFO:            imblearn: 0.14.1
+2026-04-13 22:27:27,773:INFO:   category_encoders: 2.7.0
+2026-04-13 22:27:27,773:INFO:            lightgbm: 4.6.0
+2026-04-13 22:27:27,773:INFO:               numba: 0.62.1
+2026-04-13 22:27:27,773:INFO:            requests: 2.32.5
+2026-04-13 22:27:27,773:INFO:          matplotlib: 3.7.5
+2026-04-13 22:27:27,773:INFO:          scikitplot: 0.3.7
+2026-04-13 22:27:27,773:INFO:         yellowbrick: 1.5
+2026-04-13 22:27:27,773:INFO:              plotly: 6.5.0
+2026-04-13 22:27:27,773:INFO:    plotly-resampler: Not installed
+2026-04-13 22:27:27,773:INFO:             kaleido: 1.2.0
+2026-04-13 22:27:27,773:INFO:           schemdraw: 0.15
+2026-04-13 22:27:27,773:INFO:         statsmodels: 0.14.6
+2026-04-13 22:27:27,773:INFO:              sktime: 0.26.0
+2026-04-13 22:27:27,773:INFO:               tbats: 1.1.3
+2026-04-13 22:27:27,773:INFO:            pmdarima: 2.0.4
+2026-04-13 22:27:27,773:INFO:              psutil: 7.1.3
+2026-04-13 22:27:27,773:INFO:          markupsafe: 3.0.3
+2026-04-13 22:27:27,773:INFO:             pickle5: Not installed
+2026-04-13 22:27:27,774:INFO:         cloudpickle: 3.1.2
+2026-04-13 22:27:27,774:INFO:         deprecation: 2.1.0
+2026-04-13 22:27:27,774:INFO:              xxhash: 3.6.0
+2026-04-13 22:27:27,774:INFO:           wurlitzer: Not installed
+2026-04-13 22:27:27,774:INFO:PyCaret optional dependencies:
+2026-04-13 22:27:27,774:INFO:                shap: 0.44.1
+2026-04-13 22:27:27,774:INFO:           interpret: 0.6.9
+2026-04-13 22:27:27,774:INFO:                umap: 0.5.7
+2026-04-13 22:27:27,774:INFO:     ydata_profiling: 4.18.1
+2026-04-13 22:27:27,774:INFO:  explainerdashboard: 0.5.8
+2026-04-13 22:27:27,774:INFO:             autoviz: Not installed
+2026-04-13 22:27:27,774:INFO:           fairlearn: 0.7.0
+2026-04-13 22:27:27,774:INFO:          deepchecks: Not installed
+2026-04-13 22:27:27,774:INFO:             xgboost: 3.1.2
+2026-04-13 22:27:27,774:INFO:            catboost: 1.2.8
+2026-04-13 22:27:27,774:INFO:              kmodes: 0.12.2
+2026-04-13 22:27:27,774:INFO:             mlxtend: 0.23.4
+2026-04-13 22:27:27,774:INFO:       statsforecast: 1.5.0
+2026-04-13 22:27:27,774:INFO:        tune_sklearn: Not installed
+2026-04-13 22:27:27,774:INFO:                 ray: Not installed
+2026-04-13 22:27:27,774:INFO:            hyperopt: 0.2.7
+2026-04-13 22:27:27,774:INFO:              optuna: 4.6.0
+2026-04-13 22:27:27,774:INFO:               skopt: 0.10.2
+2026-04-13 22:27:27,774:INFO:              mlflow: 3.11.1
+2026-04-13 22:27:27,774:INFO:              gradio: 6.11.0
+2026-04-13 22:27:27,774:INFO:             fastapi: 0.135.3
+2026-04-13 22:27:27,774:INFO:             uvicorn: 0.44.0
+2026-04-13 22:27:27,774:INFO:              m2cgen: 0.10.0
+2026-04-13 22:27:27,774:INFO:           evidently: 0.4.40
+2026-04-13 22:27:27,774:INFO:               fugue: 0.8.7
+2026-04-13 22:27:27,775:INFO:           streamlit: Not installed
+2026-04-13 22:27:27,775:INFO:             prophet: Not installed
+2026-04-13 22:27:27,775:INFO:None
+2026-04-13 22:27:27,775:INFO:Set up data.
+2026-04-13 22:27:27,779:INFO:Set up index.
+2026-04-13 22:27:27,779:INFO:Assigning column types.
+2026-04-13 22:27:27,781:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-13 22:27:27,781:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2026-04-13 22:27:27,781:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:27:27,781:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2026-04-13 22:27:27,781:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:27:27,781:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-13 22:27:27,782:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:27:27,782:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:27:27,783:INFO:Preparing preprocessing pipeline...
+2026-04-13 22:27:27,783:INFO:Set up simple imputation.
+2026-04-13 22:27:27,783:INFO:Set up feature normalization.
+2026-04-13 22:27:27,802:INFO:Finished creating preprocessing pipeline.
+2026-04-13 22:27:27,805:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\LAYGEN~1\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['fixed acidity',
+                                             'volatile acidity', 'citric acid',
+                                             'residual sugar', 'chlorides',
+                                             'free sulfur dioxide',
+                                             'total sulfur dioxide', 'density',
+                                             'pH', 'sulphates', 'alcohol'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))])
+2026-04-13 22:27:27,805:INFO:Creating final display dataframe.
+2026-04-13 22:27:27,823:INFO:Setup _display_container:                Description                 Value
+0               Session id                   123
+1      Original data shape            (6497, 11)
+2   Transformed data shape            (6497, 11)
+3         Numeric features                    11
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                Normalize                  True
+9         Normalize method                zscore
+10                CPU Jobs                    -1
+11                 Use GPU                 False
+12          Log Experiment                 False
+13         Experiment Name  cluster-default-name
+14                     USI                  63e3
+2026-04-13 22:27:27,833:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:27:27,834:INFO:Soft dependency imported: kmodes: 0.12.2
+2026-04-13 22:27:27,835:INFO:setup() successfully completed in 0.1s...............
+2026-04-13 22:27:27,867:INFO:Initializing create_model()
+2026-04-13 22:27:27,868:INFO:create_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, estimator=kmeans, num_clusters=4, fraction=0.05, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-13 22:27:27,869:INFO:Checking exceptions
+2026-04-13 22:27:27,999:INFO:Importing untrained model
+2026-04-13 22:27:28,010:INFO:K-Means Clustering Imported successfully
+2026-04-13 22:27:28,014:INFO:Fitting Model
+2026-04-13 22:27:28,888:INFO:KMeans(n_clusters=4, random_state=123)
+2026-04-13 22:27:28,888:INFO:create_models() successfully completed......................................
+2026-04-13 22:27:28,897:INFO:Uploading results into container
+2026-04-13 22:27:28,903:INFO:Uploading model into container now
+2026-04-13 22:27:28,916:INFO:_master_model_container: 1
+2026-04-13 22:27:28,918:INFO:_display_container: 2
+2026-04-13 22:27:28,918:INFO:KMeans(n_clusters=4, random_state=123)
+2026-04-13 22:27:28,918:INFO:create_model() successfully completed......................................
+2026-04-13 22:27:29,888:INFO:Initializing plot_model()
+2026-04-13 22:27:29,888:INFO:plot_model(plot=elbow, fold=None, verbose=True, display=None, display_format=None, estimator=KMeans(n_clusters=4, random_state=123), feature_name=None, fit_kwargs=None, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, system=True)
+2026-04-13 22:27:29,888:INFO:Checking exceptions
+2026-04-13 22:27:29,893:INFO:Preloading libraries
+2026-04-13 22:27:29,894:INFO:Copying training dataset
+2026-04-13 22:27:29,895:INFO:Plot type: elbow
+2026-04-13 22:27:29,921:INFO:Fitting Model
+2026-04-13 22:27:30,373:INFO:Visual Rendered Successfully
+2026-04-13 22:27:30,854:INFO:plot_model() successfully completed......................................
+2026-04-13 22:27:30,890:INFO:Initializing create_model()
+2026-04-13 22:27:30,891:INFO:create_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, estimator=kmeans, num_clusters=6, fraction=0.05, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-13 22:27:30,891:INFO:Checking exceptions
+2026-04-13 22:27:30,974:INFO:Importing untrained model
+2026-04-13 22:27:30,991:INFO:K-Means Clustering Imported successfully
+2026-04-13 22:27:31,006:INFO:Fitting Model
+2026-04-13 22:27:32,059:INFO:KMeans(n_clusters=6, random_state=123)
+2026-04-13 22:27:32,059:INFO:create_models() successfully completed......................................
+2026-04-13 22:27:32,072:INFO:Uploading results into container
+2026-04-13 22:27:32,074:INFO:Uploading model into container now
+2026-04-13 22:27:32,091:INFO:_master_model_container: 2
+2026-04-13 22:27:32,091:INFO:_display_container: 3
+2026-04-13 22:27:32,091:INFO:KMeans(n_clusters=6, random_state=123)
+2026-04-13 22:27:32,091:INFO:create_model() successfully completed......................................
+2026-04-13 22:27:32,675:INFO:Initializing evaluate_model()
+2026-04-13 22:27:32,676:INFO:evaluate_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, estimator=KMeans(n_clusters=6, random_state=123), fold=None, fit_kwargs=None, plot_kwargs=None, feature_name=None, groups=None)
+2026-04-13 22:27:32,695:INFO:Initializing plot_model()
+2026-04-13 22:27:32,695:INFO:plot_model(plot=pipeline, fold=None, verbose=False, display=None, display_format=None, estimator=KMeans(n_clusters=6, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, system=True)
+2026-04-13 22:27:32,695:INFO:Checking exceptions
+2026-04-13 22:27:32,698:INFO:Preloading libraries
+2026-04-13 22:27:32,698:INFO:Copying training dataset
+2026-04-13 22:27:32,699:INFO:Plot type: pipeline
+2026-04-13 22:27:32,806:INFO:Visual Rendered Successfully
+2026-04-13 22:27:33,207:INFO:plot_model() successfully completed......................................
+2026-04-13 22:29:01,223:INFO:Initializing plot_model()
+2026-04-13 22:29:01,224:INFO:plot_model(plot=cluster, fold=None, verbose=False, display=None, display_format=None, estimator=KMeans(n_clusters=6, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, system=True)
+2026-04-13 22:29:01,224:INFO:Checking exceptions
+2026-04-13 22:29:01,225:INFO:Preloading libraries
+2026-04-13 22:29:01,225:INFO:Copying training dataset
+2026-04-13 22:29:01,225:INFO:Plot type: cluster
+2026-04-13 22:29:01,225:INFO:SubProcess assign_model() called ==================================
+2026-04-13 22:29:01,226:INFO:Initializing assign_model()
+2026-04-13 22:29:01,226:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, model=KMeans(n_clusters=6, random_state=123), transformation=True, score=True, verbose=False)
+2026-04-13 22:29:01,226:INFO:Checking exceptions
+2026-04-13 22:29:01,226:INFO:Determining Trained Model
+2026-04-13 22:29:01,226:INFO:Trained Model : K-Means Clustering
+2026-04-13 22:29:01,226:INFO:Copying data
+2026-04-13 22:29:01,255:INFO:Transformation parameter set to True. Assigned clusters are attached on transformed dataset.
+2026-04-13 22:29:01,257:INFO:(6497, 12)
+2026-04-13 22:29:01,257:INFO:assign_model() successfully completed......................................
+2026-04-13 22:29:01,257:INFO:SubProcess assign_model() end ==================================
+2026-04-13 22:29:01,258:INFO:Fitting PCA()
+2026-04-13 22:29:01,267:INFO:Sorting dataframe
+2026-04-13 22:29:01,270:INFO:Rendering Visual
+2026-04-13 22:29:01,398:INFO:Visual Rendered Successfully
+2026-04-13 22:29:01,756:INFO:plot_model() successfully completed......................................
+2026-04-13 22:29:10,182:INFO:Initializing plot_model()
+2026-04-13 22:29:10,182:INFO:plot_model(plot=tsne, fold=None, verbose=False, display=None, display_format=None, estimator=KMeans(n_clusters=6, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, system=True)
+2026-04-13 22:29:10,184:INFO:Checking exceptions
+2026-04-13 22:29:10,186:INFO:Preloading libraries
+2026-04-13 22:29:10,187:INFO:Copying training dataset
+2026-04-13 22:29:10,187:INFO:Plot type: tsne
+2026-04-13 22:29:10,187:INFO:SubProcess assign_model() called ==================================
+2026-04-13 22:29:10,187:INFO:Initializing assign_model()
+2026-04-13 22:29:10,187:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, model=KMeans(n_clusters=6, random_state=123), transformation=True, score=False, verbose=False)
+2026-04-13 22:29:10,187:INFO:Checking exceptions
+2026-04-13 22:29:10,187:INFO:Determining Trained Model
+2026-04-13 22:29:10,187:INFO:Trained Model : K-Means Clustering
+2026-04-13 22:29:10,187:INFO:Copying data
+2026-04-13 22:29:10,202:INFO:Transformation parameter set to True. Assigned clusters are attached on transformed dataset.
+2026-04-13 22:29:10,203:INFO:(6497, 12)
+2026-04-13 22:29:10,203:INFO:assign_model() successfully completed......................................
+2026-04-13 22:29:10,203:INFO:SubProcess assign_model() end ==================================
+2026-04-13 22:29:10,203:INFO:Fitting TSNE()
+2026-04-13 22:29:44,096:INFO:Sorting dataframe
+2026-04-13 22:29:44,101:INFO:Rendering Visual
+2026-04-13 22:29:44,178:INFO:Visual Rendered Successfully
+2026-04-13 22:29:44,776:INFO:plot_model() successfully completed......................................
+2026-04-13 22:33:16,222:INFO:Initializing plot_model()
+2026-04-13 22:33:16,222:INFO:plot_model(plot=elbow, fold=None, verbose=False, display=None, display_format=None, estimator=KMeans(n_clusters=6, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, system=True)
+2026-04-13 22:33:16,223:INFO:Checking exceptions
+2026-04-13 22:33:16,226:INFO:Preloading libraries
+2026-04-13 22:33:16,226:INFO:Copying training dataset
+2026-04-13 22:33:16,226:INFO:Plot type: elbow
+2026-04-13 22:33:16,241:INFO:Fitting Model
+2026-04-13 22:33:16,612:INFO:Visual Rendered Successfully
+2026-04-13 22:33:16,960:INFO:plot_model() successfully completed......................................
+2026-04-13 22:33:28,477:INFO:Initializing plot_model()
+2026-04-13 22:33:28,477:INFO:plot_model(plot=tsne, fold=None, verbose=False, display=None, display_format=None, estimator=KMeans(n_clusters=6, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, system=True)
+2026-04-13 22:33:28,477:INFO:Checking exceptions
+2026-04-13 22:33:28,479:INFO:Preloading libraries
+2026-04-13 22:33:28,479:INFO:Copying training dataset
+2026-04-13 22:33:28,479:INFO:Plot type: tsne
+2026-04-13 22:33:28,480:INFO:SubProcess assign_model() called ==================================
+2026-04-13 22:33:28,480:INFO:Initializing assign_model()
+2026-04-13 22:33:28,480:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, model=KMeans(n_clusters=6, random_state=123), transformation=True, score=False, verbose=False)
+2026-04-13 22:33:28,480:INFO:Checking exceptions
+2026-04-13 22:33:28,480:INFO:Determining Trained Model
+2026-04-13 22:33:28,480:INFO:Trained Model : K-Means Clustering
+2026-04-13 22:33:28,480:INFO:Copying data
+2026-04-13 22:33:28,496:INFO:Transformation parameter set to True. Assigned clusters are attached on transformed dataset.
+2026-04-13 22:33:28,498:INFO:(6497, 12)
+2026-04-13 22:33:28,498:INFO:assign_model() successfully completed......................................
+2026-04-13 22:33:28,498:INFO:SubProcess assign_model() end ==================================
+2026-04-13 22:33:28,499:INFO:Fitting TSNE()
+2026-04-13 22:34:28,872:INFO:Sorting dataframe
+2026-04-13 22:34:28,879:INFO:Rendering Visual
+2026-04-13 22:34:28,953:INFO:Visual Rendered Successfully
+2026-04-13 22:34:29,436:INFO:plot_model() successfully completed......................................
+2026-04-13 22:34:46,490:INFO:Initializing assign_model()
+2026-04-13 22:34:46,490:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001E71813FBB0>, model=KMeans(n_clusters=6, random_state=123), transformation=False, score=True, verbose=True)
+2026-04-13 22:34:46,491:INFO:Checking exceptions
+2026-04-13 22:34:46,491:INFO:Determining Trained Model
+2026-04-13 22:34:46,491:INFO:Trained Model : K-Means Clustering
+2026-04-13 22:34:46,491:INFO:Copying data
+2026-04-13 22:34:46,498:INFO:(6497, 12)
+2026-04-13 22:34:46,499:INFO:assign_model() successfully completed......................................
+2026-04-13 22:35:23,906:INFO:Initializing save_model()
+2026-04-13 22:35:23,906:INFO:save_model(model=KMeans(n_clusters=6, random_state=123), model_name=pipeline_wine_cluster, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\LAYGEN~1\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['fixed acidity',
+                                             'volatile acidity', 'citric acid',
+                                             'residual sugar', 'chlorides',
+                                             'free sulfur dioxide',
+                                             'total sulfur dioxide', 'density',
+                                             'pH', 'sulphates', 'alcohol'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))]), verbose=True, use_case=MLUsecase.CLUSTERING, kwargs={})
+2026-04-13 22:35:23,906:INFO:Adding model into prep_pipe
+2026-04-13 22:35:23,922:INFO:pipeline_wine_cluster.pkl saved in current working directory
+2026-04-13 22:35:23,931:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['fixed acidity',
+                                             'volatile acidity', 'citric acid',
+                                             'residual sugar', 'chlorides',
+                                             'free sulfur dioxide',
+                                             'total sulfur dioxide', 'density',
+                                             'pH', 'sulphates', 'alcohol'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model', KMeans(n_clusters=6, random_state=123))])
+2026-04-13 22:35:23,932:INFO:save_model() successfully completed......................................
+2026-04-13 22:40:30,868:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 22:40:30,868:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 22:40:30,868:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 22:40:30,868:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-13 22:40:33,162:INFO:Initializing load_model()
+2026-04-13 22:40:33,163:INFO:load_model(model_name=pipeline_wine_cluster, platform=None, authentication=None, verbose=True)
+2026-04-13 22:40:33,168:WARNING:C:\Users\laygenda surya putra\AppData\Local\Programs\Python\Python310\lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-04-13 22:40:48,511:INFO:Initializing predict_model()
+2026-04-13 22:40:48,512:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001F09D458BE0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['fixed acidity',
+                                             'volatile acidity', 'citric acid',
+                                             'residual sugar', 'chlorides',
+                                             'free sulfur dioxide',
+                                             'total sulfur dioxide', 'density',
+                                             'pH', 'sulphates', 'alcohol'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model', KMeans(n_clusters=6, random_state=123))]), ml_usecase=None)
+2026-04-13 22:40:48,512:INFO:Set up data.
